@@ -29,11 +29,24 @@ None of this music is mine. Each track belongs to its artist and keeps its own C
 - Subnucleus (`subnucleus.m4a`)
 - Omega Point Theory (`omega-point-theory.m4a`)
 
+## Beyond Frequency, Beyond Frequency
+
+[Source](https://archive.org/details/mstk011). [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/).
+
+- Perfect Harmony (`beyond-frequency-perfect-harmony.m4a`)
+- Stand By Me (`beyond-frequency-stand-by-me.m4a`)
+
 ## Callejas, Páramo
 
 [Source](https://archive.org/details/MNF041_Callejas--Paramo). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 - Páramo 2 (`callejas-paramo-2.m4a`)
+
+## Crypton, mstk007
+
+[Source](https://archive.org/details/mstk007). [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/).
+
+- Sweet Threat (`crypton-sweet-threat.m4a`)
 
 ## Cyanea, Strepto Sonaris
 
@@ -67,11 +80,24 @@ None of this music is mine. Each track belongs to its artist and keeps its own C
 - Synesthesia (`dipt-synesthesia.m4a`)
 - Inner Circle (`dipt-inner-circle.m4a`)
 
+## Dan Guidance, Upon Reflection / Feel Free
+
+[Source](https://archive.org/details/mstk013). [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/).
+
+- Upon Reflection (`dan-guidance-upon-reflection.m4a`)
+
 ## DeepWarmth, Night Sessions
 
 [Source](https://archive.org/details/CFM060). [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
 - Status (Owen Ni Remix) (`deepwarmth-status-owen-ni-remix.m4a`)
+
+## Deephno, Night Music / Inure Mind
+
+[Source](https://archive.org/details/mstk015). [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/).
+
+- Night Music (`deephno-night-music.m4a`)
+- Inure Mind (`deephno-inure-mind.m4a`)
 
 ## Dsum, IRIS
 
@@ -110,6 +136,19 @@ None of this music is mine. Each track belongs to its artist and keeps its own C
 - Latitudes Intermedias (`eviru-dibad-latitudes-intermedias.m4a`)
 - Hora Dorada (`eviru-dibad-hora-dorada.m4a`)
 
+## Fishy, New Life EP
+
+[Source](https://archive.org/details/mstk008). [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/).
+
+- Moving Through Dreams (`fishy-moving-through-dreams.m4a`)
+- New Life (`fishy-new-life.m4a`)
+
+## Infuzoria, mstk005
+
+[Source](https://archive.org/details/mstk005). [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/).
+
+- Auroral Storm (`infuzoria-auroral-storm.m4a`)
+
 ## Insanity Circle, Itinerario Nocturno
 
 [Source](https://archive.org/details/MNF036_Insanity_Circle--Itinerario_Nocturno). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
@@ -127,6 +166,12 @@ None of this music is mine. Each track belongs to its artist and keeps its own C
 - Phosphorescence (Archaic Revival Remix) (`insanity-circle-phosphorescence-archaic-revival-remix.m4a`)
 - Ritual Of Colors (`insanity-circle-ritual-of-colors.m4a`)
 - Photosynthesis (`insanity-circle-photosynthesis.m4a`)
+
+## KaLGaN, mstk001: Deepness EP
+
+[Source](https://archive.org/details/mstk001). [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/).
+
+- Ethik (`kalgan-ethik.m4a`)
 
 ## Kevin MacLeod, incompetech
 
@@ -158,6 +203,25 @@ None of this music is mine. Each track belongs to its artist and keeps its own C
 - Data 10 (`liquid-level-data-10.m4a`)
 - Data 12 (`liquid-level-data-12.m4a`)
 
+## MCP, mstk003
+
+[Source](https://archive.org/details/mstk003). [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/).
+
+- Soul (`mcp-soul.m4a`)
+
+## Meanone, Candle Light Therapy LP
+
+[Source](https://archive.org/details/mstk014). [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/).
+
+- We Are Flying Home (`meanone-we-are-flying-home.m4a`)
+
+## Mineral, Still Waiting / Everytime You Are Near
+
+[Source](https://archive.org/details/mstk010). [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/).
+
+- Still Waiting (`mineral-still-waiting.m4a`)
+- Everytime You Are Near (`mineral-everytime-you-are-near.m4a`)
+
 ## Neutron404, rest003
 
 [Source](https://archive.org/details/rest003). [CC BY-NC-SA 2.0](https://creativecommons.org/licenses/by-nc-sa/2.0/).
@@ -176,6 +240,24 @@ None of this music is mine. Each track belongs to its artist and keeps its own C
 - The Subjective Array of Normality (`normal-music-the-subjective-array-of-normality.m4a`)
 - Close Your Eyes and You Too Can Make Normal Music (`normal-music-close-your-eyes-and-you-too-can-make-normal-music.m4a`)
 
+## Nothing, Candle Light Therapy LP
+
+[Source](https://archive.org/details/mstk014). [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/).
+
+- Waiting Of Present (`nothing-waiting-of-present.m4a`)
+
+## Parhelia, Candle Light Therapy LP
+
+[Source](https://archive.org/details/mstk014). [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/).
+
+- Siriuslove (`parhelia-siriuslove.m4a`)
+
+## Psychadelik Pedestrian, Psychadelik Pedestrian
+
+[Source](https://archive.org/details/toulp1). [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+
+- Eternal Truth (`psychadelik-pedestrian-eternal-truth.m4a`)
+
 ## Softspace, Experiments at the Edge of Time
 
 [Source](https://archive.org/details/mt007). [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).
@@ -184,8 +266,41 @@ None of this music is mine. Each track belongs to its artist and keeps its own C
 - Subliminal (`subliminal.m4a`)
 - Loons (`loons.m4a`)
 
+## Sounds Of Infinity, mstk004
+
+[Source](https://archive.org/details/mstk004). [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/).
+
+- Pianology (Widestream Remix) (`sounds-of-infinity-pianology-widestream-remix.m4a`)
+
+## Widestream, mstk001: Deepness EP
+
+[Source](https://archive.org/details/mstk001). [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/).
+
+- Between The Past And Future (`widestream-between-the-past-and-future.m4a`)
+
 ## aspect., bp4
 
 [Source](https://archive.org/details/cfm059-aspect). [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
 - bp4 [ version. ] (`aspect-bp4-version.m4a`)
+
+## kosmonaut, Astral Equations
+
+[Source](https://archive.org/details/mstk012). [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/).
+
+- Cloud Stairway (`kosmonaut-cloud-stairway.m4a`)
+- In Berlin (`kosmonaut-in-berlin.m4a`)
+- Lookin Bright (`kosmonaut-lookin-bright.m4a`)
+
+## neon, Planet Warming
+
+[Source](https://archive.org/details/mstk009). [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/).
+
+- Planetscape (`neon-planetscape.m4a`)
+- Autumn Warming (`neon-autumn-warming.m4a`)
+
+## смерть в летнюю полночь, непредсказуемость
+
+[Source](https://archive.org/details/SCL181). [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+- непредсказуемость (`scl181-03.m4a`)
