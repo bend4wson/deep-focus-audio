@@ -304,3 +304,100 @@ None of this music is mine. Each track belongs to its artist and keeps its own C
 [Source](https://archive.org/details/SCL181). [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
 - непредсказуемость (`scl181-03.m4a`)
+
+## Chris Zabriskie, I Am a Man Who Will Fight for Your Honor
+
+[Source](https://archive.org/details/ChrisZabriskieIAmAManWhoWillFightForYourHonor). [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+
+- I Am Running a Marathon with Thousands of Other Highly Qualified People Who Are All Trying to Defeat Me (`chris-zabriskie-i-am-running-a-marathon-with-thousands-of-other-highly.m4a`)
+
+## Chris Zabriskie, Stunt Island
+
+[Source](https://archive.org/details/pandacd-104-stunt-island). [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+
+- Pick Up a Convict on Alcatraz (`chris-zabriskie-pick-up-a-convict-on-alcatraz.m4a`)
+
+## Chris Zabriskie, Vendaface
+
+[Source](https://archive.org/details/pandacd-105-vendaface). [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+
+- Air Hockey Saloon (`chris-zabriskie-air-hockey-saloon.m4a`)
+
+## Chris Zabriskie, Direct to Video
+
+[Source](https://archive.org/details/ChrisZabriskieDirectToVideo). [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+
+- Direct to Video (`chris-zabriskie-direct-to-video.m4a`)
+- I Want to Fall in Love on Snapchat (`chris-zabriskie-i-want-to-fall-in-love-on-snapchat.m4a`)
+
+## Purl, återfunnen klarhet
+
+[Source](https://archive.org/details/SEDIMENT011). [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+
+- andra april (`purl-andra-april.m4a`)
+- sesphra 2 (`purl-sesphra-2.m4a`)
+
+## Kevin MacLeod, incompetech
+
+[Source](https://incompetech.com/music/royalty-free/music.html). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+- Overheat (`kevin-macleod-overheat.m4a`)
+
+## Softspace, Evening Shadows
+
+[Source](https://archive.org/details/mt014). [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+
+- Passage of Time (`softspace-passage-of-time.m4a`)
+- November Weather (`softspace-november-weather.m4a`)
+
+## Cousin Silas, Observations From Earth And Beyond
+
+[Source](https://archive.org/details/CAAM0003). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+- Sailing Through The Kuiper Belt (`cousin-silas-sailing-through-the-kuiper-belt.m4a`)
+- Lament For Ebow and Two Loops (`cousin-silas-lament-for-ebow-and-two-loops.m4a`)
+
+## Crystal Dreams, Tea Drones
+
+[Source](https://archive.org/details/bof075). [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+
+- Ocean of Green (`crystal-dreams-ocean-of-green.m4a`)
+- Blue Desert (`crystal-dreams-blue-desert.m4a`)
+
+## Lingua Lustra, Slow Time
+
+[Source](https://archive.org/details/Lingua_Lustra_-_Slow_Time). [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+
+- Avalon (`lingua-lustra-avalon.m4a`)
+
+## Seetyca, die comoedia von der zeit
+
+[Source](https://archive.org/details/Seetyca_Suite). [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).
+
+- der glaube alleyn versetzet nichts (`seetyca-der-glaube-alleyn-versetzet-nichts.m4a`)
+- warten in der ruhe (`seetyca-warten-in-der-ruhe.m4a`)
+
+## mystified, Heat Traces
+
+[Source](https://archive.org/details/HeatTraces). [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/).
+
+- Some Tension (`mystified-some-tension.m4a`)
+- Shimmering Slowly (`mystified-shimmering-slowly.m4a`)
+
+## mystified, Audio Paintings
+
+[Source](https://archive.org/details/audio_paintings). [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/).
+
+- Fire (`mystified-fire.m4a`)
+
+## The Ghost of an Alien, Dust. Time.. Gravity
+
+[Source](https://archive.org/details/Dust-Time-Gravity). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+- Dust Time Gravity (`the-ghost-of-an-alien-dust-time-gravity.m4a`)
+
+## Tenth Cloud, What About Clouds?
+
+[Source](https://archive.org/details/tenth-cloud-what-about-clouds). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+- Nothing Will Happen on a Way to Clouds (`tenth-cloud-nothing-will-happen-on-a-way-to-clouds.m4a`)
