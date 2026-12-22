@@ -1,0 +1,191 @@
+# Deep focus audio
+
+Instrumental tracks for a personal focus player, served by GitHub Pages.
+
+None of this music is mine. Each track belongs to its artist and keeps its own Creative Commons licence. Some licences require sharing alike or forbid commercial use. Every track was trimmed, filtered above 16 kHz where needed, loudness adjusted and re-encoded as AAC.
+
+## AFM, Sometimes EP
+
+[Source](https://archive.org/details/MNF033_AFM--Sometimes_EP). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+- Kerfuffle (Gabriel G Remix) (`afm-kerfuffle-gabriel-g-remix.m4a`)
+- Sometimes (Archaic Revival Remix) (`afm-sometimes-archaic-revival-remix.m4a`)
+- Kerfuffle (Sir Leaks Remix) (`afm-kerfuffle-sir-leaks-remix.m4a`)
+- Kerfuffle (Andres Gil Remix) (`afm-kerfuffle-andres-gil-remix.m4a`)
+
+## Anonym, [ARCH001] Another day at the factory
+
+[Source](https://archive.org/details/ARCH001). [CC BY-NC 2.0](https://creativecommons.org/licenses/by-nc/2.0/).
+
+- Another day at the factory (`anonym-another-day-at-the-factory.m4a`)
+
+## Argiflex, Regolith
+
+[Source](https://archive.org/details/Argiflex-Regolith). [CC BY 3.0 US](https://creativecommons.org/licenses/by/3.0/us/).
+
+- Chickpea (`chickpea.m4a`)
+- Calystegia (`calystegia.m4a`)
+- Hexadecane (`hexadecane.m4a`)
+- Subnucleus (`subnucleus.m4a`)
+- Omega Point Theory (`omega-point-theory.m4a`)
+
+## Callejas, Páramo
+
+[Source](https://archive.org/details/MNF041_Callejas--Paramo). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+- Páramo 2 (`callejas-paramo-2.m4a`)
+
+## Cyanea, Strepto Sonaris
+
+[Source](https://archive.org/details/MNF045_Cyanea--Strepto_Sonaris). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+- Strepto Sonaris (`cyanea-strepto-sonaris.m4a`)
+
+## DCM, Elevación
+
+[Source](https://archive.org/details/MNF022_DCM--Elevacion). [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+
+- Osc 3 (`dcm-osc-3.m4a`)
+- Emfisis (`dcm-emfisis.m4a`)
+- Elevación (Vandel Remix) (`dcm-elevacion-vandel-remix.m4a`)
+
+## DCM, Tunnel EP
+
+[Source](https://archive.org/details/MNF025_DCM--Tunnel_EP). [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+
+- Motor City Wave (`dcm-motor-city-wave.m4a`)
+
+## DIPT, Aural Visions
+
+[Source](https://archive.org/details/MNF046_DIPT---Aural_Visions). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+- Double Bonds (`dipt-double-bonds.m4a`)
+- Sinaptics (`dipt-sinaptics.m4a`)
+- Binding Sites (`dipt-binding-sites.m4a`)
+- New Indolics (`dipt-new-indolics.m4a`)
+- Aural Visions (`dipt-aural-visions.m4a`)
+- Synesthesia (`dipt-synesthesia.m4a`)
+- Inner Circle (`dipt-inner-circle.m4a`)
+
+## DeepWarmth, Night Sessions
+
+[Source](https://archive.org/details/CFM060). [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+- Status (Owen Ni Remix) (`deepwarmth-status-owen-ni-remix.m4a`)
+
+## Dsum, IRIS
+
+[Source](https://archive.org/details/MNF016_Dsum--Iris). [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/).
+
+- Espinas (`dsum-espinas.m4a`)
+- MtD (`dsum-mtd.m4a`)
+
+## Dsum, Intimate
+
+[Source](https://archive.org/details/MNF027_Dsum--Intimate). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+- Lure (`dsum-lure.m4a`)
+- Frolic (`dsum-frolic.m4a`)
+- Humble (`dsum-humble.m4a`)
+
+## Dsum, Strepto Sonaris
+
+[Source](https://archive.org/details/MNF045_Cyanea--Strepto_Sonaris). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+- Channels (`dsum-channels.m4a`)
+- Temptation (`dsum-temptation.m4a`)
+- Temptation (Samuel L. Session Remix) (`dsum-temptation-samuel-l-session-remix.m4a`)
+
+## Dsum & Morris, Arium FL
+
+[Source](https://archive.org/details/MNF023_Dsum_Morris--Arium_FL). [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+
+- N283153 O813222 (`dsum-morris-n283153-o813222.m4a`)
+
+## Eviru Dibad, Altitud Sur
+
+[Source](https://archive.org/details/MNF021_Eviru_Dibad--Altitud_Sur). [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+
+- El Espejismo Azul (`eviru-dibad-el-espejismo-azul.m4a`)
+- Latitudes Intermedias (`eviru-dibad-latitudes-intermedias.m4a`)
+- Hora Dorada (`eviru-dibad-hora-dorada.m4a`)
+
+## Insanity Circle, Itinerario Nocturno
+
+[Source](https://archive.org/details/MNF036_Insanity_Circle--Itinerario_Nocturno). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+- En Camino (`insanity-circle-en-camino.m4a`)
+- Warm Up (`insanity-circle-warm-up.m4a`)
+- Bienvenido De Vuelta (`insanity-circle-bienvenido-de-vuelta.m4a`)
+- De Regreso (`insanity-circle-de-regreso.m4a`)
+
+## Insanity Circle, Ritual Of Colors
+
+[Source](https://archive.org/details/MNF029_Insanity_Circle--Ritual_Of_Colors). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+- Phosphorescence (`insanity-circle-phosphorescence.m4a`)
+- Phosphorescence (Archaic Revival Remix) (`insanity-circle-phosphorescence-archaic-revival-remix.m4a`)
+- Ritual Of Colors (`insanity-circle-ritual-of-colors.m4a`)
+- Photosynthesis (`insanity-circle-photosynthesis.m4a`)
+
+## Kevin MacLeod, incompetech
+
+[Source](https://incompetech.com/music/royalty-free/music.html). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+- Beauty Flow (`beauty-flow.m4a`)
+- Brain Dance (`brain-dance.m4a`)
+- Limit 70 (`limit-70.m4a`)
+- Realizer (`realizer.m4a`)
+- Rising Tide (`rising-tide.m4a`)
+- Ethernight Club (`ethernight-club.m4a`)
+- Half Mystery (`half-mystery.m4a`)
+- Sincerely (`sincerely.m4a`)
+- Numinous Shine (`numinous-shine.m4a`)
+- Soaring (`soaring.m4a`)
+
+## Lingua Lustra, Violet
+
+[Source](https://archive.org/details/Lingua_Lustra_-_Violet). [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+
+- Toadstool of dreams (`lingua-lustra-toadstool-of-dreams.m4a`)
+
+## Liquid Level, Database
+
+[Source](https://archive.org/details/CFM055LiquidLevelDatabase). [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+- Data 1 (`liquid-level-data-1.m4a`)
+- Data 2 (`liquid-level-data-2.m4a`)
+- Data 10 (`liquid-level-data-10.m4a`)
+- Data 12 (`liquid-level-data-12.m4a`)
+
+## Neutron404, rest003
+
+[Source](https://archive.org/details/rest003). [CC BY-NC-SA 2.0](https://creativecommons.org/licenses/by-nc-sa/2.0/).
+
+- Spatial (`neutron404-spatial.m4a`)
+- Extent (`neutron404-extent.m4a`)
+- Deep Flute (`neutron404-deep-flute.m4a`)
+- Akkumulator (`neutron404-akkumulator.m4a`)
+- Bentasmic (`neutron404-bentasmic.m4a`)
+- Viktoria (Bonus Track) (`neutron404-viktoria-bonus-track.m4a`)
+
+## Normal Music, Generic
+
+[Source](https://archive.org/details/zero068). [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/).
+
+- The Subjective Array of Normality (`normal-music-the-subjective-array-of-normality.m4a`)
+- Close Your Eyes and You Too Can Make Normal Music (`normal-music-close-your-eyes-and-you-too-can-make-normal-music.m4a`)
+
+## Softspace, Experiments at the Edge of Time
+
+[Source](https://archive.org/details/mt007). [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).
+
+- Candle Flicker (`candle-flicker.m4a`)
+- Subliminal (`subliminal.m4a`)
+- Loons (`loons.m4a`)
+
+## aspect., bp4
+
+[Source](https://archive.org/details/cfm059-aspect). [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+- bp4 [ version. ] (`aspect-bp4-version.m4a`)
